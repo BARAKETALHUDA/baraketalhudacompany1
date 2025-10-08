@@ -1,0 +1,3727 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة بركة الهدى للسياحة والسفر والحج والعمرة - أفضل رحلات سياحية في الأردن</title>
+    <meta name="description" content="اكتشف جمال الأردن مع شركة بركة الهدى للسياحة والسفر والحج والعمرة. رحلات إلى البتراء، وادي رم، العقبة وأكثر. أسعار مميزة وجودة عالية.">
+    <meta name="keywords" content="السياحة في الأردن, رحلات البتراء, وادي رم, العقبة, شركة سياحة أردنية, سفر وسياحة, الحج والعمرة">
+    <meta name="author" content="شركة بركة الهدى للسياحة والسفر والحج والعمرة">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" as="style">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Performance optimizations */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            loading: lazy;
+            will-change: transform;
+        }
+        
+        /* Touch optimizations for mobile */
+        @media (hover: none) and (pointer: coarse) {
+            .tour-card, .btn, .nav-link {
+                -webkit-tap-highlight-color: transparent;
+                touch-action: manipulation;
+            }
+        }
+        
+        /* Weather Widget */
+        .weather-widget {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+            border: 2px solid #16a34a;
+        }
+        
+        .weather-widget i {
+            color: #f59e0b;
+            margin-left: 8px;
+        }
+        
+        /* Date & Time Widget */
+        .datetime-widget {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+            border: 2px solid #16a34a;
+        }
+        
+        .datetime-widget i {
+            color: #667eea;
+            margin-left: 8px;
+        }
+        
+        /* Language Switcher */
+        .language-switcher {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(22, 163, 74, 0.3);
+            z-index: 1000;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .language-switcher:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(22, 163, 74, 0.4);
+        }
+        
+        /* Navigation */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            padding: 8px 15px;
+            margin-bottom: 15px;
+            position: sticky;
+            top: 80px;
+            z-index: 100;
+            border: 2px solid #16a34a;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #4a5568;
+        }
+        
+        .logo i {
+            color: #16a34a;
+            margin-left: 6px;
+            font-size: 1.2rem;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 3px;
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+        
+        .nav-link {
+            display: flex;
+            align-items: center;
+            padding: 6px 12px;
+            color: #4a5568;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .nav-link:hover {
+            background: #16a34a;
+            color: white;
+            transform: translateY(-1px);
+        }
+        
+        .nav-link.active {
+            background: #16a34a;
+            color: white;
+        }
+        
+        .nav-link i {
+            margin-left: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #4a5568;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+        
+        /* Page System */
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Cards */
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid #16a34a;
+        }
+        
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.9), rgba(21, 128, 61, 0.9)), url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            color: white;
+            margin-bottom: 15px;
+            border: 2px solid #16a34a;
+        }
+        
+        .hero h1 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero p {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #fbbf24;
+        }
+        
+        .hero-images {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .hero-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            box-shadow: 0 4px 15px rgba(22, 163, 74, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(22, 163, 74, 0.5);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+        }
+        
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: #16a34a;
+            border: 2px solid #16a34a;
+        }
+        
+        .btn-outline:hover {
+            background: #16a34a;
+            color: white;
+        }
+        
+        /* Tour Cards - Updated for medium size */
+        .tour-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .tour-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid #16a34a;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .tour-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7));
+            z-index: 1;
+            border-radius: 12px;
+        }
+        
+        .tour-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+        }
+        
+        .tour-image-container {
+            width: 100%;
+            height: 140px;
+            overflow: hidden;
+            position: relative;
+            background-color: #f0f0f0;
+        }
+        
+        .tour-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        
+        .tour-card:hover .tour-image {
+            transform: scale(1.05);
+        }
+        
+        .tour-image-fallback {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+        
+        .tour-content {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .tour-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: white !important;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+        
+        .tour-description {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+            line-height: 1.4;
+            flex-grow: 1;
+        }
+        
+        .tour-price {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #fbbf24 !important;
+            margin-bottom: 12px;
+        }
+        
+        .tour-duration {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(251, 191, 36, 0.2) !important;
+            color: #fbbf24 !important;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        
+        .tour-duration i {
+            margin-left: 4px;
+        }
+        
+        .tour-includes {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 10px;
+            margin-bottom: 12px;
+        }
+        
+        .tour-includes h4 {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 6px;
+        }
+        
+        .tour-includes ul {
+            list-style-type: none;
+            padding-right: 12px;
+        }
+        
+        .tour-includes li {
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 3px;
+            position: relative;
+        }
+        
+        .tour-includes li:before {
+            content: "✓";
+            color: #10b981;
+            position: absolute;
+            right: -12px;
+        }
+        
+        .tour-optional {
+            font-size: 0.7rem;
+            color: #764ba2;
+            font-style: italic;
+            margin-top: 4px;
+        }
+        
+        /* Special South Package */
+        .special-south-package {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.95), rgba(21, 128, 61, 0.95)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nlCN76QMa89glhesJWi6sG8WMcTcrQholA&s');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+            border: 2px solid #16a34a;
+        }
+        
+        .special-south-package::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .special-south-package::after {
+            content: '';
+            position: absolute;
+            bottom: -25px;
+            left: -25px;
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .special-south-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+        
+        .special-south-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .special-south-subtitle {
+            font-size: 1rem;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .special-south-destinations {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .destination-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-weight: 600;
+            backdrop-filter: blur(5px);
+            font-size: 0.8rem;
+        }
+        
+        .special-south-price {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .special-south-price-note {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .special-south-duration {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+            font-size: 0.8rem;
+        }
+        
+        .special-south-duration i {
+            margin-left: 6px;
+            font-size: 0.9rem;
+        }
+        
+        .special-south-includes {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .special-south-includes h3 {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .special-south-includes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+            text-align: right;
+        }
+        
+        .special-south-includes-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+        }
+        
+        .special-south-includes-item i {
+            color: #fbbf24;
+            font-size: 0.9rem;
+        }
+        
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .team-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border: 2px solid #16a34a;
+        }
+        
+        .team-card:hover {
+            transform: translateY(-3px);
+        }
+        
+        .team-image-container {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 12px;
+            border: 3px solid #16a34a;
+            background-color: #f0f0f0;
+        }
+        
+        .team-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .team-image-fallback {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .team-name {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 4px;
+        }
+        
+        .team-position {
+            color: #718096;
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+        }
+        
+        .team-phone {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f7fafc;
+            padding: 6px 12px;
+            border-radius: 15px;
+            margin-top: 8px;
+            color: #4a5568;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+        
+        .team-phone i {
+            margin-left: 6px;
+            color: #16a34a;
+        }
+        
+        .team-contact {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .team-contact a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #16a34a;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        
+        .team-contact a:hover {
+            background: #15803d;
+        }
+        
+        /* Contact Form */
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #2d3748;
+            font-size: 0.9rem;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #16a34a;
+        }
+        
+        /* Modal - Updated with green color */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .modal.active {
+            display: flex;
+        }
+        
+        .modal-content {
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(22, 163, 74, 0.4);
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+        
+        .modal-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .modal-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            margin-bottom: 12px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+            font-size: 0.9rem;
+        }
+        
+        .contact-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-2px);
+        }
+        
+        .contact-item i {
+            margin-left: 8px;
+            color: #fbbf24;
+            font-size: 1rem;
+        }
+        
+        .representatives-section {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .representatives-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .representatives-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .representative-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease;
+        }
+        
+        .representative-card:hover {
+            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .representative-image-container {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 12px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .representative-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .representative-name {
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: white;
+        }
+        
+        .representative-position {
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .representative-phone {
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+            color: white;
+            font-weight: 600;
+        }
+        
+        .representative-links {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .representative-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .representative-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .representative-link i {
+            font-size: 1rem;
+        }
+        
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #16a34a;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+            z-index: 2000;
+            font-weight: 600;
+            animation: slideDown 0.3s ease;
+            font-size: 0.9rem;
+        }
+        
+        @keyframes slideDown {
+            from { transform: translate(-50%, -100%); }
+            to { transform: translate(-50%, 0); }
+        }
+        
+        /* Special Offer */
+        .special-offer {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid #16a34a;
+        }
+        
+        .special-offer::before {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .special-offer::after {
+            content: '';
+            position: absolute;
+            bottom: -25px;
+            left: -25px;
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .special-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .special-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .special-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+        
+        /* Tour Details Modal - Updated Green Theme */
+        .tour-details-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 1001;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .tour-details-modal.active {
+            display: flex;
+        }
+        
+        .tour-details-content {
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            color: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 1000px;
+            width: 100%;
+            max-height: 95vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: 0 25px 80px rgba(22, 163, 74, 0.5);
+        }
+        
+        .tour-details-close {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .tour-details-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+        
+        .tour-details-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .tour-details-title {
+            font-size: 2rem;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 12px;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .tour-details-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        
+        .tour-details-section {
+            margin-bottom: 25px;
+        }
+        
+        .tour-details-section h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .tour-details-section h3 i {
+            color: #fbbf24;
+            font-size: 1.3rem;
+        }
+        
+        .tour-details-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .tour-details-list li {
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            border-right: 4px solid #fbbf24;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-weight: 500;
+            backdrop-filter: blur(5px);
+        }
+        
+        .tour-details-list li:hover {
+            transform: translateX(8px);
+            background: rgba(255, 255, 255, 0.25);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Day Sections */
+        .day-section {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .day-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #fbbf24;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .day-title i {
+            font-size: 1.2rem;
+        }
+        
+        /* Image Gallery */
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+        
+        .gallery-image {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .gallery-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Updated Contact Info Box - Green Theme */
+        .contact-info-box {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 25px 0;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-info-box::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 160px;
+            height: 160px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .contact-info-box::after {
+            content: '';
+            position: absolute;
+            bottom: -40px;
+            left: -40px;
+            width: 120px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        
+        .contact-info-box h4 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .representatives-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .representative-info-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .representative-info-item:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .representative-info-name {
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: white;
+        }
+        
+        .representative-info-phone {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .representative-info-phone i {
+            color: #fbbf24;
+            font-size: 1.1rem;
+        }
+        
+        /* Footer */
+        .footer {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px 15px;
+            margin-top: 20px;
+            text-align: center;
+            border: 2px solid #16a34a;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-link {
+            color: #4a5568;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            font-size: 0.85rem;
+        }
+        
+        .footer-link:hover {
+            color: #16a34a;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: #16a34a;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .social-link:hover {
+            transform: translateY(-2px);
+        }
+        
+        /* Responsive - Enhanced for mobile performance */
+        @media (max-width: 768px) {
+            /* Performance optimizations */
+            * {
+                -webkit-transform: translateZ(0);
+                transform: translateZ(0);
+            }
+            
+            .weather-widget, .datetime-widget {
+                font-size: 0.8rem;
+                padding: 10px;
+            }
+            
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 15px;
+                border-radius: 0 0 12px 12px;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .hero h1 {
+                font-size: 1.2rem;
+            }
+            
+            .hero p {
+                font-size: 0.85rem;
+            }
+            
+            .tour-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            
+            .tour-image-container {
+                height: 200px; /* زيادة الارتفاع على الهاتف */
+            }
+            
+            .tour-image {
+                width: 100% !important;
+                height: 100% !important;
+                object-fit: cover !important;
+                position: static !important;
+                top: auto !important;
+                left: auto !important;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .special-south-title {
+                font-size: 1.2rem;
+            }
+            
+            .special-south-price {
+                font-size: 1.5rem;
+            }
+            
+            .special-south-includes-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .team-image-container {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .team-image {
+                width: 100% !important;
+                height: 100% !important;
+                object-fit: cover !important;
+            }
+            
+            .representatives-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                padding: 20px;
+                max-width: 95%;
+            }
+            
+            .tour-details-content {
+                padding: 20px;
+                max-height: 95vh;
+            }
+            
+            .tour-details-title {
+                font-size: 1.5rem;
+            }
+            
+            .tour-details-section h3 {
+                font-size: 1.2rem;
+            }
+            
+            .tour-details-list li {
+                font-size: 0.9rem;
+                padding: 12px 15px;
+            }
+            
+            .day-title {
+                font-size: 1.1rem;
+            }
+            
+            .image-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .gallery-image {
+                height: 200px !important;
+            }
+            
+            .representatives-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info-box h4 {
+                font-size: 1.2rem;
+            }
+            
+            .representative-info-name {
+                font-size: 1rem;
+            }
+            
+            .representative-info-phone {
+                font-size: 0.95rem;
+            }
+            
+            .hero-images {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            .hero-image {
+                width: 100px !important;
+                height: 100px !important;
+            }
+            
+            /* Mobile performance optimizations */
+            .tour-card, .card, .btn {
+                will-change: transform;
+                -webkit-backface-visibility: hidden;
+                backface-visibility: hidden;
+            }
+            
+            /* Optimize touch interactions */
+            .btn, .tour-card, .nav-link {
+                -webkit-tap-highlight-color: transparent;
+                touch-action: manipulation;
+            }
+        }
+        
+        /* Background Images for Tour Cards */
+        .petra-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://www.visitpetra.jo/uploads/ThingtodoImages/a181b8b0-d200-4a5f-9a7e-476952cd126a.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .ash-shifina-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://telefericajloun.jo/sites/default/files/styles/max_650x650/public/2024-04/WhatsApp%20Image%202024-04-16%20at%2011.42.23.jpeg?itok=S_OVx9jQ');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .south-tours-page {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.05), rgba(21, 128, 61, 0.05)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nlCN76QMa89glhesJWi6sG8WMcTcrQholA&s');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        .north-tours-page {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.05), rgba(21, 128, 61, 0.05)), url('https://petra.gov.jo/upload/634909130884123005.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        .aqaba-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://s7g10.scene7.com/is/image/accorhotels/GettyImages-1288858945:8by10?wid=412&hei=515&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .shobak-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx2aucJNaM7ZfqibQtch7EUarTmZKs_t76iQ&s');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .wadi-rum-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUz9uVCqb0M8xsBIsb4fdOFCPvYnUfr-hkOA&s');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .tafila-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://petra.gov.jo/upload/1730017369618.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .karak-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nlCN76QMa89glhesJWi6sG8WMcTcrQholA&s');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .amman-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://backend.royanews.tv/storage/images/tags/669bd3ad9a3901721488301.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .umm-qais-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://www.jannah.jo/images/hotel-img1.png');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .umm-jimal-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://rasidnews.com/assets/2024-06-22/images/203995_1_1719058070.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* New North Tours Backgrounds */
+        .jerash-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://petra.gov.jo/upload/634909130884123005.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .ajloun-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST5l-XrLAr24DVMWmmzTS3HnDkR-E9TgLcVA&s');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .irbid-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Irbid_City.jpg/1280px-Irbid_City.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .jarash-tour-card {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://www.visitjordan.com/assets/uploads/jerash-roman-amphitheater.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Weather Widget -->
+    <div class="weather-widget">
+        <i class="fas fa-sun"></i>
+        <span id="temperature">درجة الحرارة: <span id="tempValue">28</span>°C</span>
+    </div>
+    
+    <!-- Date & Time Widget -->
+    <div class="datetime-widget">
+        <i class="fas fa-calendar-alt"></i>
+        <span id="currentDate"></span>
+        <i class="fas fa-clock"></i>
+        <span id="currentTime"></span>
+    </div>
+    
+    <!-- Language Switcher -->
+    <div class="language-switcher" onclick="toggleLanguage()">
+        <i class="fas fa-globe"></i>
+        <span id="langText">English</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-plane-departure"></i>
+                    <span id="logoText">شركة بركة الهدى للسياحة والسفر والحج والعمرة</span>
+                </div>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" onclick="switchPage('home-page')">
+                            <i class="fas fa-home"></i>
+                            <span class="nav-text">الرئيسية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="switchPage('south-tours-page')">
+                            <i class="fas fa-sun"></i>
+                            <span class="nav-text">رحلات الجنوب</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="switchPage('north-tours-page')">
+                            <i class="fas fa-mountain"></i>
+                            <span class="nav-text">رحلات الشمال</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="switchPage('about-page')">
+                            <i class="fas fa-info-circle"></i>
+                            <span class="nav-text">من نحن</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" onclick="switchPage('contact-page')">
+                            <i class="fas fa-phone"></i>
+                            <span class="nav-text">اتصل بنا</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h2 class="modal-title" id="modalTitle">احجز رحلتك الآن</h2>
+            
+            <div class="contact-section">
+                <a href="tel:0780572390" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span id="modalPhone">مركز الحجز: 0780572390</span>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100063571899468&mibextid=ZbWKwL" class="contact-item" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                    <span id="modalFacebook">صفحة الفيسبوك</span>
+                </a>
+            </div>
+            
+            <div class="representatives-section">
+                <h3 class="representatives-title" id="modalRepsTitle">مندوبونا السياحيون</h3>
+                <div class="representatives-grid">
+                    <div class="representative-card">
+                        <div class="representative-image-container">
+                            <img src="https://scontent.famm9-1.fna.fbcdn.net/v/t39.30808-6/502896224_9277130542387995_5371750308231798887_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=cf85f3&_nc_eui2=AeG0lRjdDoWQ2-Dvj7nvmnTTB8yJXeGcV3AHzIld4ZxXcBQqNgf5V5PERg_dK6b3m8GGYgPR8PGOb8m9xDr52pjm&_nc_ohc=GQp2b3xe_icQ7kNvwGSph3L&_nc_oc=AdnxhSVfMdXIIVln2mAB71k_wSotk08G3pPYwkCfM2kfc9T5ZN-oY6nYfTWi0vmP5BU&_nc_zt=23&_nc_ht=scontent.famm9-1.fna&_nc_gid=Wlb5EI436fa1DOYu-ZPh1g&oh=00_AfZ-7UIY9uFpaLH2YIJCWZNLY_nPDvqHunOkhaCblVMMnQ&oe=68E22C45" alt="محمود المساعيد" class="representative-image">
+                        </div>
+                        <h4 class="representative-name">محمود المساعيد</h4>
+                        <p class="representative-position" id="modalPos1">منسق الرحلات والمندوب السياحي</p>
+                        <p class="representative-phone">0780572390</p>
+                        <div class="representative-links">
+                            <a href="https://wa.me/962780572390" class="representative-link" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="tel:0780572390" class="representative-link">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="representative-card">
+                        <div class="representative-image-container">
+                            <img src="https://z-cdn-media.chatglm.cn/files/53df8c8b-f1c7-4bfe-8422-aebf06d80225_pasted_image_1759332595696.jpg?auth_key=1790888824-b2a543207043420e8b0024e98ad08041-0-3a504c1a87895c5bfe99007bea9baef4" alt="محمد الأسمر" class="representative-image">
+                        </div>
+                        <h4 class="representative-name">محمد الأسمر</h4>
+                        <p class="representative-position" id="modalPos2">منسق الرحلات والمندوب السياحي</p>
+                        <p class="representative-phone">0778386783</p>
+                        <div class="representative-links">
+                            <a href="https://wa.me/9627778386783" class="representative-link" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="tel:0778386783" class="representative-link">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Petra Tour Details Modal -->
+    <div class="tour-details-modal" id="petraTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closePetraTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">رحلة البتراء ووادي رم والعقبة</h2>
+                <p class="tour-details-subtitle">رحلة مميزة لمدة 3 أيام في أجمل معالم جنوب الأردن</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <!-- اليوم الأول -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الأول
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه البترا مع الوقوف في الاستراحات على الطريق</li>
+                        <li>وصول مركز زوار البترا وزيارة الموقع الاثري</li>
+                        <li>العودة إلى السوق التجاري في البترا (وقت حر للتسوق والغداء اختياري)</li>
+                        <li>التوجه للفندق واستلام الغرف والمبيت</li>
+                        <li>تناول وجبة العشاء</li>
+                        <li>حضور سهرة مسائية فلكلورية في مركز زوار البترا (نهاية الاسبوع)</li>
+                    </ul>
+                </div>
+                
+                <!-- اليوم الثاني -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثاني
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>تناول وجبة الإفطار</li>
+                        <li>التوجه الى العقبة</li>
+                        <li>الوصول الى العقبة - وقت حر للنشاطات البحرية والتسوق والغداء (اختياري)</li>
+                        <li>التوجه الى مركز زوار وادي رم</li>
+                        <li>استلام الخيم وتناول وجبة العشاء والمبيت</li>
+                    </ul>
+                </div>
+                
+                <!-- اليوم الثالث -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثالث
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>بعد الافطار وقت حر لركوب الجمال او عمل رحلات في الصحراء (إختياري)</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                    <li>وجبة العشاء والمبيت ووجبة الإفطار</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المواقع السياحية والمحميات إن وجدت</li>
+                    <li>أية نشاطات خلال البرنامج</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-info-circle"></i> ملاحظات هامة</h3>
+                <ul class="tour-details-list">
+                    <li>الأسعار للشخص في غرفة مزدوجة او ثلاثية</li>
+                    <li>الاطفال المرافقين لذويهم ولغاية عمر (4 سنوات مجانا)</li>
+                    <li>من 5 سنوات ولغاية 11 سنة: 50% من الأسعار</li>
+                    <li>انطلاق الباص بين الساعة 06:00 و الساعة 08:00</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://www.visitpetra.jo/uploads/ThingtodoImages/a181b8b0-d200-4a5f-9a7e-476952cd126a.jpg" alt="البتراء" class="gallery-image">
+                    <img src="https://cdn.alweb.com/thumbs/jordanencyclopedia/article/fit710x532/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86.jpg" alt="البتراء" class="gallery-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUz9uVCqb0M8xsBIsb4fdOFCPvYnUfr-hkOA&s" alt="وادي رم" class="gallery-image">
+                    <img src="https://s7g10.scene7.com/is/image/accorhotels/GettyImages-1288858945:8by10?wid=412&hei=515&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB" alt="العقبة" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shobak Tour Details Modal -->
+    <div class="tour-details-modal" id="shobakTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeShobakTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">الشوبك (مبيت) – البتراء</h2>
+                <p class="tour-details-subtitle">رحلة مميزة لمدة يومين في قلعة الشوبك والمدينة الوردية</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <!-- اليوم الأول -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الأول
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه قلعة الشوبك</li>
+                        <li>زيارة قلعة الشوبك الأثرية</li>
+                        <li>التوجه للفندق والمبيت</li>
+                        <li>تناول وجبة العشاء</li>
+                    </ul>
+                </div>
+                
+                <!-- اليوم الثاني -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثاني
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>تناول وجبة الإفطار</li>
+                        <li>التوجه إلى البتراء</li>
+                        <li>زيارة الموقع الأثري في البترا</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                    <li>الفندق</li>
+                    <li>دليل سياحي</li>
+                    <li>وجبات الغداء = الفطور</li>
+                    <li>جولة سياحية</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المواقع السياحية</li>
+                    <li>وجبات العشاء</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx2aucJNaM7ZfqibQtch7EUarTmZKs_t76iQ&s" alt="قلعة الشوبك" class="gallery-image">
+                    <img src="https://cdn.alweb.com/thumbs/jordanencyclopedia/article/fit710x532/%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%81-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86.jpg" alt="البتراء" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wadi Rum Tour Details Modal -->
+    <div class="tour-details-modal" id="wadiRumTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeWadiRumTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">وادي رم</h2>
+                <p class="tour-details-subtitle">تجربة فريدة في صحراء وادي رم الساحرة</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الأول
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه وادي رم</li>
+                        <li>الوصول إلى مركز زوار وادي رم</li>
+                        <li>استلام الخيم</li>
+                        <li>تناول وجبة العشاء</li>
+                        <li>شرب الشاي على الحطب</li>
+                        <li>المسير الليلي بالشموع</li>
+                        <li>المبيت في مخيم وادي رم</li>
+                    </ul>
+                </div>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثاني
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>تناول وجبة الإفطار (بوفيه مفتوح)</li>
+                        <li>استكشاف جبال وادي رم</li>
+                        <li>وقت حر للنشاطات</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات ذهابا وإيابا</li>
+                    <li>الفطور بوفيه مفتوح</li>
+                    <li>عشاء بوفيه مفتوح</li>
+                    <li>شرب الشاي على الحطب</li>
+                    <li>المسير الليلي بالشموع</li>
+                    <li>المبيت في مخيم وادي رم</li>
+                    <li>استكشاف جبال وادي رم</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>ركوب الجمال</li>
+                    <li>رحلات الصحراء</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUz9uVCqb0M8xsBIsb4fdOFCPvYnUfr-hkOA&s" alt="وادي رم" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Aqaba Tour Details Modal -->
+    <div class="tour-details-modal" id="aqabaTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeAqabaTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">العقبة</h2>
+                <p class="tour-details-subtitle">لؤلؤة البحر الأحمر</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الأول
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه العقبة</li>
+                        <li>الوصول إلى العقبة</li>
+                        <li>وقت حر للنشاطات البحرية</li>
+                        <li>التسوق</li>
+                        <li>تناول وجبة العشاء</li>
+                        <li>المبيت</li>
+                    </ul>
+                </div>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثاني
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>تناول وجبة الإفطار (بوفيه مفتوح)</li>
+                        <li>وقت حر للنشاطات</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات ذهابا وإيابا</li>
+                    <li>الفطور بوفيه مفتوح</li>
+                    <li>عشاء بوفيه مفتوح</li>
+                    <li>شرب الشاي على الحطب</li>
+                    <li>المسير الليلي بالشموع</li>
+                    <li>المبيت في مخيم وادي رم</li>
+                    <li>استكشاف جبال وادي رم</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>النشاطات البحرية</li>
+                    <li>الغداء</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://s7g10.scene7.com/is/image/accorhotels/GettyImages-1288858945:8by10?wid=412&hei=515&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB" alt="العقبة" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tafila Tour Details Modal -->
+    <div class="tour-details-modal" id="tafilaTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeTafilaTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">الطفيلة</h2>
+                <p class="tour-details-subtitle">جولة في الطفيلة وضانا والسلع والمعطن</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الواحد
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه الطفيلة</li>
+                        <li>زيارة مدينة الطفيلة</li>
+                        <li>التوجه إلى ضانا</li>
+                        <li>زيارة محمية ضانا</li>
+                        <li>زيارة السلع</li>
+                        <li>زيارة المعطن</li>
+                        <li>تناول وجبة الغداء</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                    <li>وجبة الغداء</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المحميات</li>
+                    <li>أية نشاطات خلال البرنامج</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://petra.gov.jo/upload/1730017369618.jpg" alt="الطفيلة" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Karak Tour Details Modal -->
+    <div class="tour-details-modal" id="karakTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeKarakTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">الكرك</h2>
+                <p class="tour-details-subtitle">جولة في قلعة الكرك الأثرية والسوق التراثي</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الواحد
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه الكرك</li>
+                        <li>زيارة قلعة الكرك الأثرية</li>
+                        <li>زيارة السوق التراثي</li>
+                        <li>تناول وجبة الغداء</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                    <li>وجبة الغداء في مطعم سياحي مرخص</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المواقع السياحية والمحميات إن وجدت</li>
+                    <li>أية نشاطات خلال البرنامج</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-info-circle"></i> ملاحظات هامة</h3>
+                <ul class="tour-details-list">
+                    <li>الأسعار للشخص الواحد</li>
+                    <li>الأطفال المرافقين لذويهم ولغاية عمر (4 سنوات مجانا)</li>
+                    <li>من 5 - 11 سنة: 50% من الأسعار</li>
+                    <li>انطلاق الباص الساعة 08:00</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nlCN76QMa89glhesJWi6sG8WMcTcrQholA&s" alt="قلعة الكرك" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Amman Tour Details Modal -->
+    <div class="tour-details-modal" id="ammanTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeAmmanTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">عمان (مبيت) 3 نجوم - جرش/عجلون</h2>
+                <p class="tour-details-subtitle">رحلة مميزة لمدة يومين في عمان وجرش وعجلون</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <!-- اليوم الأول -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الأول
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه عمان</li>
+                        <li>زيارة معالم مدينة عمان</li>
+                        <li>التوجه للفندق واستلام الغرف والمبيت</li>
+                        <li>تناول وجبة العشاء</li>
+                    </ul>
+                </div>
+                
+                <!-- اليوم الثاني -->
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الثاني
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>تناول وجبة الإفطار</li>
+                        <li>التوجه إلى جرش</li>
+                        <li>زيارة الآثار الرومانية في جرش</li>
+                        <li>التوجه إلى عجلون</li>
+                        <li>زيارة قلعة عجلون</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                    <li>وجبة الإفطار والمبيت</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المواقع السياحية</li>
+                    <li>وجبات الغداء</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://backend.royanews.tv/storage/images/tags/669bd3ad9a3901721488301.jpg" alt="عمان" class="gallery-image">
+                    <img src="https://petra.gov.jo/upload/634909130884123005.jpg" alt="جرش" class="gallery-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST5l-XrLAr24DVMWmmzTS3HnDkR-E9TgLcVA&s" alt="عجلون" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Umm Qais Tour Details Modal -->
+    <div class="tour-details-modal" id="ummQaisTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeUmmQaisTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">رحلة أم قيس وجرش</h2>
+                <p class="tour-details-subtitle">جولة مميزة في أم قيس وجرش مع ضيافة تراثية</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الواحد
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه أم قيس</li>
+                        <li>زيارة الموقع الأثري في أم قيس</li>
+                        <li>الاستمتاع بالمناظر الطبيعية</li>
+                        <li>التوجه إلى جرش</li>
+                        <li>زيارة الآثار الرومانية في جرش</li>
+                        <li>تناول وجبة الغداء مع ضيافة تراثية</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات ذهابا وإيابا</li>
+                    <li>وجبة الغداء مع ضيافة تراثية</li>
+                    <li>دليل سياحي</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>رسوم دخول المواقع الأثرية</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://www.jannah.jo/images/hotel-img1.png" alt="أم قيس" class="gallery-image">
+                    <img src="https://petra.gov.jo/upload/634909130884123005.jpg" alt="جرش" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Umm Jimal Tour Details Modal -->
+    <div class="tour-details-modal" id="ummJimalTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeUmmJimalTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">أم الجمال (الرويال مون)</h2>
+                <p class="tour-details-subtitle">الرويال مون</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الواحد
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه أم الجمال</li>
+                        <li>الوصول إلى منتجع الرويال مون</li>
+                        <li>وقت حر للاستمتاع بالمسابح</li>
+                        <li>تناول وجبة الغداء</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات ذهابا وإيابا</li>
+                    <li>الغداء</li>
+                    <li>تذاكر الدخول إلى المنتجع والمسابح</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>النشاطات الإضافية</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://rasidnews.com/assets/2024-06-22/images/203995_1_1719058070.jpg" alt="أم الجمال" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ash Shifina Tour Details Modal -->
+    <div class="tour-details-modal" id="ashShifinaTourDetailsModal">
+        <div class="tour-details-content">
+            <button class="tour-details-close" onclick="closeAshShifinaTourDetails()">&times;</button>
+            
+            <div class="tour-details-header">
+                <h2 class="tour-details-title">غابات اشتفينا</h2>
+                <p class="tour-details-subtitle">شلالات راجب</p>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-route"></i> برنامج الرحلة</h3>
+                
+                <div class="day-section">
+                    <h4 class="day-title">
+                        <i class="fas fa-calendar-day"></i>
+                        اليوم الواحد
+                    </h4>
+                    <ul class="tour-details-list">
+                        <li>الانطلاق باتجاه غابات اشتفينا</li>
+                        <li>الوصول إلى شلالات راجب</li>
+                        <li>وقت حر للاستمتاع بالطبيعة</li>
+                        <li>تناول وجبة الغداء</li>
+                        <li>العودة</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-check-circle"></i> الأسعار تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>المواصلات ذهابا وإيابا</li>
+                    <li>الغداء</li>
+                    <li>تذاكر الدخول إلى الشلالات</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-times-circle"></i> الأسعار لا تشمل</h3>
+                <ul class="tour-details-list">
+                    <li>ركوب التلفريك</li>
+                </ul>
+            </div>
+            
+            <div class="tour-details-section">
+                <h3><i class="fas fa-images"></i> معرض الصور</h3>
+                <div class="image-gallery">
+                    <img src="https://telefericajloun.jo/sites/default/files/styles/max_650x650/public/2024-04/WhatsApp%20Image%202024-04-16%20at%2011.42.23.jpeg?itok=S_OVx9jQ" alt="غابات اشتفينا" class="gallery-image">
+                </div>
+            </div>
+            
+            <div class="contact-info-box">
+                <h4>للاستفسار والحجز</h4>
+                <div class="representatives-info">
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمود المساعيد</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    <div class="representative-info-item">
+                        <div class="representative-info-name">محمد الأسمر</div>
+                        <div class="representative-info-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 40px;" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Home Page -->
+        <div id="home-page" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <h1 id="heroTitle">شركة بركة الهدى للسياحة والسفر والحج والعمرة</h1>
+                <p class="hero-subtitle" id="heroSubtitle">اردننا جنة وبهواها تغنى</p>
+                
+                <div class="hero-images">
+                    <img src="https://www.visitpetra.jo/uploads/ThingtodoImages/a181b8b0-d200-4a5f-9a7e-476952cd126a.jpg" alt="البتراء" class="hero-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUz9uVCqb0M8xsBIsb4fdOFCPvYnUfr-hkOA&s" alt="وادي رم" class="hero-image">
+                    <img src="https://s7g10.scene7.com/is/image/accorhotels/GettyImages-1288858945:8by10?wid=412&hei=515&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB" alt="العقبة" class="hero-image">
+                </div>
+                
+                <button class="btn btn-primary" onclick="showModal()">
+                    <i class="fas fa-calendar-check ml-2"></i>
+                    <span id="heroBtn">احجز الآن</span>
+                </button>
+            </section>
+
+            <!-- Featured Tours -->
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="toursTitle">رحلاتنا السياحية</h2>
+                <div class="tour-grid">
+                    <div class="tour-card" onclick="switchPage('south-tours-page')">
+                        <div class="tour-image-container">
+                            <img src="https://www.visitpetra.jo/uploads/ThingtodoImages/a181b8b0-d200-4a5f-9a7e-476952cd126a.jpg" alt="البتراء" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title" id="southToursTitle">رحلات الجنوب</h3>
+                            <p class="tour-description" id="southToursDesc">البتراء، وادي رم، العقبة</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                3 أيام
+                            </div>
+                            <div class="tour-price">27.5 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showPetraTourDetails()">
+                                <span id="viewDetailsBtn">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card" onclick="switchPage('north-tours-page')">
+                        <div class="tour-image-container">
+                            <img src="https://www.jannah.jo/images/hotel-img1.png" alt="أم قيس" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title" id="northToursTitle">رحلات الشمال</h3>
+                            <p class="tour-description" id="northToursDesc">أم قيس، أم الجمال، غابات اشتفينا</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); switchPage('north-tours-page')">
+                                <span id="exploreBtn">استكشف</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="teamTitle">فريق العمل</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-image-container">
+                            <img src="https://scontent.famm3-3.fna.fbcdn.net/v/t39.30808-6/509599416_9918763671539989_1472577037266055326_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeERrGTooGqJ16jkHy0EzBhjw9Z1AlkvOi7D1nUCWS86LucClGxEP1RyJl4pQocNAAhbXR8kJ8gbHoSuAggk6dam&_nc_ohc=Ykrptc8xE2sQ7kNvwFLavSb&_nc_oc=AdnNCgXlVehRXsey3Eg90MGGLXzKdWW6CJZyYVTpRSPGmgnqYy87H-ge65MlNgd120U&_nc_zt=23&_nc_ht=scontent.famm3-3.fna&_nc_gid=7nmeHIPfG1kYZEtXwvTVyw&oh=00_AfdLkSYfnpk7FLqQAOYu1NrzAKo9fWzYkPPuWKdAmhpyOQ&oe=68E583BD" alt="أحمد الحوري" class="team-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="team-image-fallback" style="display: none;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <h3 class="team-name">أحمد الحوري</h3>
+                        <p class="team-position" id="managerPos">مدير الشركة</p>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="team-image-container">
+                            <img src="https://scontent.famm9-1.fna.fbcdn.net/v/t39.30808-6/502896224_9277130542387995_5371750308231798887_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=cf85f3&_nc_eui2=AeG0lRjdDoWQ2-Dvj7nvmnTTB8yJXeGcV3AHzIld4ZxXcBQqNgf5V5PERg_dK6b3m8GGYgPR8PGOb8m9xDr52pjm&_nc_ohc=GQp2b3xe_icQ7kNvwGSph3L&_nc_oc=AdnxhSVfMdXIIVln2mAB71k_wSotk08G3pPYwkCfM2kfc9T5ZN-oY6nYfTWi0vmP5BU&_nc_zt=23&_nc_ht=scontent.famm9-1.fna&_nc_gid=Wlb5EI436fa1DOYu-ZPh1g&oh=00_AfZ-7UIY9uFpaLH2YIJCWZNLY_nPDvqHunOkhaCblVMMnQ&oe=68E22C45" alt="محمود المساعيد" class="team-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="team-image-fallback" style="display: none;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <h3 class="team-name">محمود المساعيد</h3>
+                        <p class="team-position" id="coordinatorPos">منسق الرحلات والمندوب السياحي</p>
+                        <div class="team-phone">
+                            <i class="fas fa-phone"></i>
+                            0780572390
+                        </div>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="team-image-container">
+                            <img src="https://z-cdn-media.chatglm.cn/files/53df8c8b-f1c7-4bfe-8422-aebf06d80225_pasted_image_1759332595696.jpg?auth_key=1790888824-b2a543207043420e8b0024e98ad08041-0-3a504c1a87895c5bfe99007bea9baef4" alt="محمد الأسمر" class="team-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="team-image-fallback" style="display: none;">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <h3 class="team-name">محمد الأسمر</h3>
+                        <p class="team-position" id="coordinatorPos2">منسق الرحلات والمندوب السياحي</p>
+                        <div class="team-phone">
+                            <i class="fas fa-phone"></i>
+                            0778386783
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- South Tours Page -->
+        <div id="south-tours-page" class="page south-tours-page">
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="southPageTitle">رحلات الجنوب</h2>
+                
+                <!-- Special South Package -->
+                <div class="special-south-package">
+                    <div class="special-south-content">
+                        <h2 class="special-south-title" id="specialSouthTitle">عرض خاص: رحلة الجنوب المتكاملة</h2>
+                        <p class="special-south-subtitle" id="specialSouthSubtitle">استكشف أجمل معالم جنوب الأردن في رحلة لا تُنسى</p>
+                        
+                        <div class="special-south-destinations">
+                            <div class="destination-badge">
+                                <i class="fas fa-monument ml-2"></i>
+                                البتراء
+                            </div>
+                            <div class="destination-badge">
+                                <i class="fas fa-mountain ml-2"></i>
+                                وادي رم
+                            </div>
+                            <div class="destination-badge">
+                                <i class="fas fa-umbrella-beach ml-2"></i>
+                                العقبة
+                            </div>
+                        </div>
+                        
+                        <div class="special-south-duration">
+                            <i class="fas fa-clock"></i>
+                            مدة الرحلة: 3 أيام
+                        </div>
+                        
+                        <div class="special-south-price">27.5 د.أ</div>
+                        <p class="special-south-price-note" id="priceNote">للشخص الواحد</p>
+                        
+                        <div class="special-south-includes">
+                            <h3 id="packageIncludes">الرحلة تشمل:</h3>
+                            <div class="special-south-includes-grid">
+                                <div class="special-south-includes-item">
+                                    <i class="fas fa-bus"></i>
+                                    <span id="transportation">المواصلات ذهابا وإيابا</span>
+                                </div>
+                                <div class="special-south-includes-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <span id="meals">وجبات الإفطار والعشاء</span>
+                                </div>
+                                <div class="special-south-includes-item">
+                                    <i class="fas fa-bed"></i>
+                                    <span id="accommodation">المبيت في الفنادق والمخيم</span>
+                                </div>
+                                <div class="special-south-includes-item">
+                                    <i class="fas fa-user-tie"></i>
+                                    <span id="guide">مرشد سياحي متخصص</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-success" style="font-size: 1rem; padding: 12px 35px;" onclick="showPetraTourDetails()">
+                            <i class="fas fa-calendar-check ml-2"></i>
+                            <span id="bookOfferBtn">احجز العرض الآن</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Individual South Tours -->
+                <div class="tour-grid">
+                    <div class="tour-card petra-tour-card" onclick="showPetraTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://www.visitpetra.jo/uploads/ThingtodoImages/a181b8b0-d200-4a5f-9a7e-476952cd126a.jpg" alt="البتراء" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">البتراء ووادي رم والعقبة</h3>
+                            <p class="tour-description" id="petraDesc">رحلة مميزة لمدة 3 أيام</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                3 أيام
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle2">يشمل:</h4>
+                                <ul>
+                                    <li id="include1">المواصلات ذهابا وإيابا</li>
+                                    <li id="include2">وجبات الإفطار والعشاء</li>
+                                    <li id="include3">المبيت في الفنادق والمخيم</li>
+                                    <li id="include4">مرشد سياحي متخصص</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">27.5 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showPetraTourDetails()">
+                                <span id="viewDetailsBtn2">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card shobak-tour-card" onclick="showShobakTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx2aucJNaM7ZfqibQtch7EUarTmZKs_t76iQ&s" alt="قلعة الشوبك" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">الشوبك (مبيت) – البتراء</h3>
+                            <p class="tour-description" id="shobakDesc">رحلة مميزة لمدة يومين في قلعة الشوبك والمدينة الوردية</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يومان
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle3">يشمل:</h4>
+                                <ul>
+                                    <li id="include5">المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                                    <li id="include6">الفندق</li>
+                                    <li id="include7">دليل سياحي</li>
+                                    <li id="include8">وجبات الغداء = الفطور</li>
+                                    <li id="include9">جولة سياحية</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">25 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showShobakTourDetails()">
+                                <span id="viewDetailsBtn3">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card wadi-rum-tour-card" onclick="showWadiRumTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUz9uVCqb0M8xsBIsb4fdOFCPvYnUfr-hkOA&s" alt="وادي رم" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">وادي رم</h3>
+                            <p class="tour-description" id="wadiDesc">تجربة فريدة في صحراء وادي رم الساحرة</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يومان وليلة
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle4">يشمل:</h4>
+                                <ul>
+                                    <li id="include10">المواصلات ذهابا وإيابا</li>
+                                    <li id="include11">الفطور بوفيه مفتوح</li>
+                                    <li id="include12">عشاء بوفيه مفتوح</li>
+                                    <li id="include13">شرب الشاي على الحطب</li>
+                                    <li id="include14">المسير الليلي بالشموع</li>
+                                    <li id="include15">المبيت في مخيم وادي رم</li>
+                                    <li id="include16">استكشاف جبال وادي رم</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">25 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showWadiRumTourDetails()">
+                                <span id="bookNowBtn2">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card aqaba-tour-card" onclick="showAqabaTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://s7g10.scene7.com/is/image/accorhotels/GettyImages-1288858945:8by10?wid=412&hei=515&dpr=on,2.625&qlt=75&resMode=sharp2&op_usm=0.5,0.3,2,0&iccEmbed=true&icc=sRGB" alt="العقبة" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-umbrella-beach"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">العقبة</h3>
+                            <p class="tour-description" id="aqabaDesc">لؤلؤة البحر الأحمر</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يومان وليلة
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle5">يشمل:</h4>
+                                <ul>
+                                    <li id="include17">المواصلات ذهابا وإيابا</li>
+                                    <li id="include18">الفطور بوفيه مفتوح</li>
+                                    <li id="include19">عشاء بوفيه مفتوح</li>
+                                    <li id="include20">شرب الشاي على الحطب</li>
+                                    <li id="include21">المسير الليلي بالشموع</li>
+                                    <li id="include22">المبيت في مخيم وادي رم</li>
+                                    <li id="include23">استكشاف جبال وادي رم</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">25 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showAqabaTourDetails()">
+                                <span id="bookNowBtn3">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tafila Tour Card -->
+                    <div class="tour-card tafila-tour-card" onclick="showTafilaTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://petra.gov.jo/upload/1730017369618.jpg" alt="الطفيلة" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-mountain"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">الطفيلة</h3>
+                            <p class="tour-description" id="tafilaDesc">جولة في الطفيلة وضانا والسلع والمعطن</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle10">يشمل:</h4>
+                                <ul>
+                                    <li id="include35">المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                                    <li id="include36">وجبة الغداء</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showTafilaTourDetails()">
+                                <span id="viewDetailsBtn6">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Karak Tour Card - NEW -->
+                    <div class="tour-card karak-tour-card" onclick="showKarakTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nlCN76QMa89glhesJWi6sG8WMcTcrQholA&s" alt="الكرك" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-monument"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">الكرك</h3>
+                            <p class="tour-description">زيارة قلعة الكرك الأثرية والسوق التراثي</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-includes">
+                                <h4>يشمل:</h4>
+                                <ul>
+                                    <li>المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                                    <li>وجبة الغداء في مطعم سياحي مرخص</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showKarakTourDetails()">
+                                عرض التفاصيل
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- North Tours Page -->
+        <div id="north-tours-page" class="page north-tours-page">
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="northPageTitle">رحلات الشمال</h2>
+                
+                <div class="special-offer">
+                    <div class="special-content">
+                        <h2 class="special-title" id="northOfferTitle">باقة رحلات الشمال</h2>
+                        <p id="northOfferDesc">استمتع بجمال شمال الأردن</p>
+                        <div class="special-price">10 د.أ للرحلة الواحدة</div>
+                        <button class="btn btn-success" onclick="showModal()">
+                            <span id="bookNowBtn4">احجز الآن</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="tour-grid">
+                    <!-- Amman Tour Card -->
+                    <div class="tour-card amman-tour-card" onclick="showAmmanTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://backend.royanews.tv/storage/images/tags/669bd3ad9a3901721488301.jpg" alt="عمان" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-city"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">عمان (مبيت) 3 نجوم - جرش/عجلون</h3>
+                            <p class="tour-description" id="ammanDesc">رحلة مميزة لمدة يومين في عمان وجرش وعجلون</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يومان
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle6">يشمل:</h4>
+                                <ul>
+                                    <li id="include24">المواصلات في حافلات سياحية مع دليل سياحي مرخص</li>
+                                    <li id="include25">وجبة الإفطار والمبيت</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">20 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showAmmanTourDetails()">
+                                <span id="viewDetailsBtn4">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Umm Qais & Jerash Tour Card -->
+                    <div class="tour-card umm-qais-tour-card" onclick="showUmmQaisTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://www.jannah.jo/images/hotel-img1.png" alt="أم قيس وجرش" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">رحلة أم قيس وجرش</h3>
+                            <p class="tour-description" id="umQaisDesc">جولة مميزة في أم قيس وجرش مع ضيافة تراثية</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-price">12 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showUmmQaisTourDetails()">
+                                <span id="viewDetailsBtn5">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card" onclick="showUmmJimalTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://www.jannah.jo/images/hotel-img1.png" alt="أم قيس" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">أم قيس</h3>
+                            <p class="tour-description" id="umQaisDesc2">جمال أم قيس الأثرية</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle7">يشمل:</h4>
+                                <ul>
+                                    <li id="include26">المواصلات ذهابا وإيابا</li>
+                                    <li id="include27">الغداء</li>
+                                    <li id="include28">تذاكر الدخول إلى المنتجع والمسابح</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showUmmJimalTourDetails()">
+                                <span id="bookNowBtn5">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card umm-jimal-tour-card" onclick="showUmmJimalTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://rasidnews.com/assets/2024-06-22/images/203995_1_1719058070.jpg" alt="أم الجمال" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-water"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">أم الجمال (الرويال مون)</h3>
+                            <p class="tour-description" id="umJemalDesc">الرويال مون</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle8">يشمل:</h4>
+                                <ul>
+                                    <li id="include29">المواصلات ذهابا وإيابا</li>
+                                    <li id="include30">الغداء</li>
+                                    <li id="include31">تذاكر الدخول إلى المنتجع والمسابح</li>
+                                </ul>
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showUmmJimalTourDetails()">
+                                <span id="bookNowBtn6">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card ash-shifina-tour-card" onclick="showAshShifinaTourDetails()">
+                        <div class="tour-image-container">
+                            <img src="https://telefericajloun.jo/sites/default/files/styles/max_650x650/public/2024-04/WhatsApp%20Image%202024-04-16%20at%2011.42.23.jpeg?itok=S_OVx9jQ" alt="غابات اشتفينا" class="tour-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="tour-image-fallback" style="display: none;">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                        </div>
+                        <div class="tour-content">
+                            <h3 class="tour-title">غابات اشتفينا</h3>
+                            <p class="tour-description" id="ashShifinaDesc">شلالات راجب</p>
+                            <div class="tour-duration">
+                                <i class="fas fa-clock"></i>
+                                يوم واحد
+                            </div>
+                            <div class="tour-includes">
+                                <h4 id="includesTitle9">يشمل:</h4>
+                                <ul>
+                                    <li id="include32">المواصلات ذهابا وإيابا</li>
+                                    <li id="include33">الغداء</li>
+                                    <li id="include34">تذاكر الدخول إلى الشلالات</li>
+                                </ul>
+                                <p class="tour-optional">السعر لا يشمل ركوب التلفريك</p>
+                            </div>
+                            <div class="tour-price">10 د.أ</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="event.stopPropagation(); showAshShifinaTourDetails()">
+                                <span id="bookNowBtn7">عرض التفاصيل</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Page -->
+        <div id="about-page" class="page">
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="aboutTitle">عن الشركة</h2>
+                <p style="text-align: center; color: #718096; line-height: 1.8; margin-bottom: 15px;" id="aboutDesc">
+                    شركة بركة الهدى للسياحة والسفر والحج والعمرة هي وجهتك الأولى لاكتشاف جمال الأردن. 
+                    نقدم أفضل الرحلات السياحية بأسعار تنافسية وجودة عالية.
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                    <div style="text-align: center; padding: 15px;">
+                        <i class="fas fa-eye" style="font-size: 2rem; color: #16a34a; margin-bottom: 12px;"></i>
+                        <h3 style="font-size: 1rem; font-weight: 700; color: #2d3748; margin-bottom: 8px;" id="visionTitle">رؤيتنا</h3>
+                        <p style="color: #718096;" id="visionDesc">أن نكون الوجهة الأولى للسياحة في الأردن</p>
+                    </div>
+                    <div style="text-align: center; padding: 15px;">
+                        <i class="fas fa-bullseye" style="font-size: 2rem; color: #16a34a; margin-bottom: 12px;"></i>
+                        <h3 style="font-size: 1rem; font-weight: 700; color: #2d3748; margin-bottom: 8px;" id="missionTitle">رسالتنا</h3>
+                        <p style="color: #718096;" id="missionDesc">تقديم أفضل الخدمات السياحية بجودة عالية</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contact-page" class="page">
+            <section class="card">
+                <h2 style="text-align: center; margin-bottom: 15px; color: #2d3748; font-size: 1.2rem; font-weight: 700;" id="contactTitle">اتصل بنا</h2>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 20px;">
+                    <div style="text-align: center; padding: 15px;">
+                        <i class="fas fa-map-marker-alt" style="font-size: 1.5rem; color: #16a34a; margin-bottom: 8px;"></i>
+                        <h3 style="font-size: 0.9rem; font-weight: 700; color: #2d3748; margin-bottom: 4px;" id="addressTitle">العنوان</h3>
+                        <p style="color: #718096;" id="address">عمان الجاردنز</p>
+                    </div>
+                    <div style="text-align: center; padding: 15px;">
+                        <i class="fas fa-phone" style="font-size: 1.5rem; color: #16a34a; margin-bottom: 8px;"></i>
+                        <h3 style="font-size: 0.9rem; font-weight: 700; color: #2d3748; margin-bottom: 4px;" id="phonesTitle">الهواتف</h3>
+                        <p style="color: #718096;">0780572390 - 0778386783</p>
+                    </div>
+                    <div style="text-align: center; padding: 15px;">
+                        <i class="fas fa-envelope" style="font-size: 1.5rem; color: #16a34a; margin-bottom: 8px;"></i>
+                        <h3 style="font-size: 0.9rem; font-weight: 700; color: #2d3748; margin-bottom: 4px;" id="emailTitle">البريد</h3>
+                        <p style="color: #718096;" id="email">braktelhuda4tourism@gmail.com</p>
+                    </div>
+                </div>
+                
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label class="form-label" id="nameLabel">الاسم الكامل</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" id="emailLabel">البريد الإلكتروني</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" id="messageLabel">الرسالة</label>
+                        <textarea class="form-control" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <span id="sendBtn">إرسال الرسالة</span>
+                    </button>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=100063571899468&mibextid=ZbWKwL" class="social-link" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://wa.me/962780572390" class="social-link" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://wa.me/9627778386783" class="social-link" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="#" class="footer-link" onclick="switchPage('home-page')" id="footerHome">الرئيسية</a>
+                <a href="#" class="footer-link" onclick="switchPage('south-tours-page')" id="footerSouth">رحلات الجنوب</a>
+                <a href="#" class="footer-link" onclick="switchPage('north-tours-page')" id="footerNorth">رحلات الشمال</a>
+                <a href="#" class="footer-link" onclick="switchPage('about-page')" id="footerAbout">من نحن</a>
+                <a href="#" class="footer-link" onclick="switchPage('contact-page')" id="footerContact">اتصل بنا</a>
+            </div>
+            <p style="color: #718096; margin-top: 15px;" id="footerCopyright">
+                © 2023 شركة بركة الهدى للسياحة والسفر والحج والعمرة. جميع الحقوق محفوظة.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Language translations
+        const translations = {
+            ar: {
+                heroTitle: "شركة بركة الهدى للسياحة والسفر والحج والعمرة",
+                heroSubtitle: "اردننا جنة وبهواها تغنى",
+                heroBtn: "احجز الآن",
+                toursTitle: "رحلاتنا السياحية",
+                southToursTitle: "رحلات الجنوب",
+                southToursDesc: "البتراء، وادي رم، العقبة",
+                northToursTitle: "رحلات الشمال",
+                northToursDesc: "أم قيس، أم الجمال، غابات اشتفينا",
+                viewDetailsBtn: "عرض التفاصيل",
+                exploreBtn: "استكشف",
+                teamTitle: "فريق العمل",
+                managerPos: "مدير الشركة",
+                coordinatorPos: "منسق الرحلات والمندوب السياحي",
+                aboutTitle: "عن الشركة",
+                aboutDesc: "شركة بركة الهدى للسياحة والسفر والحج والعمرة هي وجهتك الأولى لاكتشاف جمال الأردن. نقدم أفضل الرحلات السياحية بأسعار تنافسية وجودة عالية.",
+                visionTitle: "رؤيتنا",
+                visionDesc: "أن نكون الوجهة الأولى للسياحة في الأردن",
+                missionTitle: "رسالتنا",
+                missionDesc: "تقديم أفضل الخدمات السياحية بجودة عالية",
+                contactTitle: "اتصل بنا",
+                addressTitle: "العنوان",
+                address: "عمان الجاردنز",
+                phonesTitle: "الهواتف",
+                emailTitle: "البريد",
+                email: "braktelhuda4tourism@gmail.com",
+                nameLabel: "الاسم الكامل",
+                emailLabel: "البريد الإلكتروني",
+                messageLabel: "الرسالة",
+                sendBtn: "إرسال الرسالة",
+                footerHome: "الرئيسية",
+                footerSouth: "رحلات الجنوب",
+                footerNorth: "رحلات الشمال",
+                footerAbout: "من نحن",
+                footerContact: "اتصل بنا",
+                footerCopyright: "© 2023 شركة بركة الهدى للسياحة والسفر والحج والعمرة. جميع الحقوق محفوظة.",
+                modalTitle: "احجز رحلتك الآن",
+                modalPhone: "مركز الحجز: 0780572390",
+                modalFacebook: "صفحة الفيسبوك",
+                modalRepsTitle: "مندوبونا السياحيون",
+                modalPos1: "منسق الرحلات والمندوب السياحي",
+                modalPos2: "منسق الرحلات والمندوب السياحي",
+                bookNowBtn: "احجز الآن",
+                programTitle: "برنامج الرحلة",
+                day1Title: "اليوم الأول",
+                day2Title: "اليوم الثاني",
+                day3Title: "اليوم الثالث",
+                includesTitle: "الأسعار تشمل",
+                excludesTitle: "الأسعار لا تشمل",
+                notesTitle: "ملاحظات هامة",
+                galleryTitle: "معرض الصور",
+                contactTitle: "للاستفسار والحجز",
+                bookOfferBtn: "احجز العرض الآن",
+                specialSouthTitle: "عرض خاص: رحلة الجنوب المتكاملة",
+                specialSouthSubtitle: "استكشف أجمل معالم جنوب الأردن في رحلة لا تُنسى",
+                priceNote: "للشخص الواحد",
+                packageIncludes: "الرحلة تشمل:",
+                transportation: "المواصلات ذهابا وإيابا",
+                meals: "وجبات الإفطار والعشاء",
+                accommodation: "المبيت في الفنادق والمخيم",
+                guide: "مرشد سياحي متخصص",
+                southPageTitle: "رحلات الجنوب",
+                northPageTitle: "رحلات الشمال",
+                northOfferTitle: "باقة رحلات الشمال",
+                northOfferDesc: "استمتع بجمال شمال الأردن",
+                petraDesc: "رحلة مميزة لمدة 3 أيام",
+                shobakDesc: "رحلة مميزة لمدة يومين في قلعة الشوبك والمدينة الوردية",
+                wadiDesc: "تجربة فريدة في صحراء وادي رم الساحرة",
+                aqabaDesc: "لؤلؤة البحر الأحمر",
+                ammanDesc: "رحلة مميزة لمدة يومين في عمان وجرش وعجلون",
+                umQaisDesc: "جولة مميزة في أم قيس وجرش مع ضيافة تراثية",
+                umJemalDesc: "الرويال مون",
+                ashShifinaDesc: "شلالات راجب",
+                tafilaDesc: "جولة في الطفيلة وضانا والسلع والمعطن",
+                day1Item1: "الانطلاق باتجاه البترا مع الوقوف في الاستراحات على الطريق",
+                day1Item2: "وصول مركز زوار البترا وزيارة الموقع الاثري",
+                day1Item3: "العودة إلى السوق التجاري في البترا (وقت حر للتسوق والغداء اختياري)",
+                day1Item4: "التوجه للفندق واستلام الغرف والمبيت",
+                day1Item5: "تناول وجبة العشاء",
+                day1Item6: "حضور سهرة مسائية فلكلورية في مركز زوار البترا (نهاية الاسبوع)",
+                day2Item1: "تناول وجبة الإفطار",
+                day2Item2: "التوجه الى العقبة",
+                day2Item3: "الوصول الى العقبة - وقت حر للنشاطات البحرية والتسوق والغداء (اختياري)",
+                day2Item4: "التوجه الى مركز زوار وادي رم",
+                day2Item5: "استلام الخيم وتناول وجبة العشاء والمبيت",
+                day3Item1: "بعد الافطار وقت حر لركوب الجمال او عمل رحلات في الصحراء (إختياري)",
+                day3Item2: "العودة",
+                includes1: "المواصلات في حافلات سياحية مع دليل سياحي مرخص",
+                includes2: "وجبة العشاء والمبيت ووجبة الإفطار",
+                excludes1: "رسوم دخول المواقع السياحية والمحميات إن وجدت",
+                excludes2: "أية نشاطات خلال البرنامج",
+                notes1: "الأسعار للشخص في غرفة مزدوجة او ثلاثية",
+                notes2: "الاطفال المرافقين لذويهم ولغاية عمر (4 سنوات مجانا)",
+                notes3: "من 5 سنوات ولغاية 11 سنة: 50% من الأسعار",
+                notes4: "انطلاق الباص بين الساعة 06:00 و الساعة 08:00"
+            },
+            en: {
+                heroTitle: "Barak Al-Huda Tourism & Travel & Hajj & Umrah",
+                heroSubtitle: "Jordan is Paradise, Its Weather is Praised",
+                heroBtn: "Book Now",
+                toursTitle: "Our Tours",
+                southToursTitle: "South Tours",
+                southToursDesc: "Petra, Wadi Rum, Aqaba",
+                northToursTitle: "North Tours",
+                northToursDesc: "Umm Qais, Umm Jimal, Ash Shifina Forests",
+                viewDetailsBtn: "View Details",
+                exploreBtn: "Explore",
+                teamTitle: "Our Team",
+                managerPos: "Company Manager",
+                coordinatorPos: "Trip Coordinator & Tourism Representative",
+                aboutTitle: "About Us",
+                aboutDesc: "Barak Al-Huda Tourism & Travel & Hajj & Umrah is your first destination to discover the beauty of Jordan. We offer the best tourist trips at competitive prices and high quality.",
+                visionTitle: "Our Vision",
+                visionDesc: "To be the first destination for tourism in Jordan",
+                missionTitle: "Our Mission",
+                missionDesc: "Providing the best tourism services with high quality",
+                contactTitle: "Contact Us",
+                addressTitle: "Address",
+                address: "Amman Gardens",
+                phonesTitle: "Phones",
+                emailTitle: "Email",
+                email: "braktelhuda4tourism@gmail.com",
+                nameLabel: "Full Name",
+                emailLabel: "Email",
+                messageLabel: "Message",
+                sendBtn: "Send Message",
+                footerHome: "Home",
+                footerSouth: "South Tours",
+                footerNorth: "North Tours",
+                footerAbout: "About Us",
+                footerContact: "Contact Us",
+                footerCopyright: "© 2023 Barak Al-Huda Tourism & Travel & Hajj & Umrah. All rights reserved.",
+                modalTitle: "Book Your Trip Now",
+                modalPhone: "Booking Center: 0780572390",
+                modalFacebook: "Facebook Page",
+                modalRepsTitle: "Our Tourism Representatives",
+                modalPos1: "Trip Coordinator & Tourism Representative",
+                modalPos2: "Trip Coordinator & Tourism Representative",
+                bookNowBtn: "Book Now",
+                programTitle: "Trip Program",
+                day1Title: "Day One",
+                day2Title: "Day Two",
+                day3Title: "Day Three",
+                includesTitle: "Prices Include",
+                excludesTitle: "Prices Do Not Include",
+                notesTitle: "Important Notes",
+                galleryTitle: "Photo Gallery",
+                contactTitle: "For Inquiries and Booking",
+                bookOfferBtn: "Book the Offer Now",
+                specialSouthTitle: "Special Offer: Complete South Trip",
+                specialSouthSubtitle: "Discover the most beautiful landmarks of southern Jordan in an unforgettable trip",
+                priceNote: "Per person",
+                packageIncludes: "The trip includes:",
+                transportation: "Transportation to and from",
+                meals: "Breakfast and dinner meals",
+                accommodation: "Accommodation in hotels and camps",
+                guide: "Specialized tour guide",
+                southPageTitle: "South Tours",
+                northPageTitle: "North Tours",
+                northOfferTitle: "North Trips Package",
+                northOfferDesc: "Enjoy the beauty of northern Jordan",
+                petraDesc: "Special trip for 3 days",
+                shobakDesc: "Special trip for 2 days in Shobak Castle and the Rose City",
+                wadiDesc: "Unique experience in the magical Wadi Rum desert",
+                aqabaDesc: "Pearl of the Red Sea",
+                ammanDesc: "Special trip for 2 days in Amman, Jerash and Ajloun",
+                umQaisDesc: "Wonderful tour in Umm Qais and Jerash with traditional hospitality",
+                umJemalDesc: "Royal Moon",
+                ashShifinaDesc: "Rajab Waterfalls",
+                tafilaDesc: "Tour in Tafila, Dana, Al-Salt and Al-Mutan",
+                day1Item1: "Departure towards Petra with stops at rest areas on the road",
+                day1Item2: "Arrival at Petra Visitor Center and visit the archaeological site",
+                day1Item3: "Return to Petra Commercial Souk (free time for shopping and optional lunch)",
+                day1Item4: "Head to the hotel, receive rooms and overnight stay",
+                day1Item5: "Dinner",
+                day1Item6: "Attend evening folklore show at Petra Visitor Center (weekend)",
+                day2Item1: "Breakfast",
+                day2Item2: "Head to Aqaba",
+                day2Item3: "Arrival in Aqaba - free time for sea activities, shopping and lunch (optional)",
+                day2Item4: "Head to Wadi Rum Visitor Center",
+                day2Item5: "Receive tents, dinner and overnight stay",
+                day3Item1: "After breakfast, free time for camel riding or desert trips (optional)",
+                day3Item2: "Return",
+                includes1: "Transportation in tourist buses with licensed tour guide",
+                includes2: "Dinner, accommodation and breakfast",
+                excludes1: "Entrance fees to tourist sites and reserves if any",
+                excludes2: "Any activities during the program",
+                notes1: "Prices are per person in a double or triple room",
+                notes2: "Children accompanying their parents up to 4 years old are free",
+                notes3: "From 5 to 11 years: 50% of prices",
+                notes4: "Bus departure between 06:00 and 08:00"
+            }
+        };
+
+        let currentLang = 'ar';
+
+        // Update date and time
+        function updateDateTime() {
+            const now = new Date();
+            const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            
+            const dateStr = now.toLocaleDateString(currentLang === 'ar' ? 'ar-JO' : 'en-US', dateOptions);
+            const timeStr = now.toLocaleTimeString(currentLang === 'ar' ? 'ar-JO' : 'en-US', timeOptions);
+            
+            document.getElementById('currentDate').textContent = dateStr;
+            document.getElementById('currentTime').textContent = timeStr;
+        }
+
+        // Get real weather data for Jordan
+        function updateWeather() {
+            // Using OpenWeatherMap API to get real weather data for Amman, Jordan
+            const apiKey = 'b1b15e88fa797225412429c1c50c122a1'; // Demo API key
+            const city = 'Amman';
+            const countryCode = 'JO';
+            
+            fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city},${countryCode}&appid=${apiKey}&units=metric`)
+                .then(response => response.json())
+                .then(data => {
+                    const temp = Math.round(data.main.temp);
+                    document.getElementById('tempValue').textContent = temp;
+                    
+                    // Update weather icon based on conditions
+                    const weatherIcon = document.querySelector('.weather-widget i');
+                    const weatherCondition = data.weather[0].main.toLowerCase();
+                    
+                    if (weatherCondition.includes('cloud')) {
+                        weatherIcon.className = 'fas fa-cloud';
+                    } else if (weatherCondition.includes('rain')) {
+                        weatherIcon.className = 'fas fa-cloud-rain';
+                    } else if (weatherCondition.includes('snow')) {
+                        weatherIcon.className = 'fas fa-snowflake';
+                    } else if (weatherCondition.includes('thunderstorm')) {
+                        weatherIcon.className = 'fas fa-bolt';
+                    } else if (weatherCondition.includes('mist') || weatherCondition.includes('fog')) {
+                        weatherIcon.className = 'fas fa-smog';
+                    } else {
+                        weatherIcon.className = 'fas fa-sun';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching weather data:', error);
+                    // Fallback to default temperature if API fails
+                    document.getElementById('tempValue').textContent = '28';
+                });
+        }
+
+        // Toggle language
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            updateLanguage();
+            updateDateTime();
+        }
+
+        // Update language
+        function updateLanguage() {
+            const isRTL = currentLang === 'ar';
+            document.documentElement.dir = isRTL ? 'rtl' : 'ltr';
+            document.documentElement.lang = currentLang;
+            
+            // Update all translatable elements
+            Object.keys(translations[currentLang]).forEach(key => {
+                const element = document.getElementById(key);
+                if (element) {
+                    element.textContent = translations[currentLang][key];
+                }
+            });
+            
+            // Update lang switcher text
+            document.getElementById('langText').textContent = currentLang === 'ar' ? 'English' : 'العربية';
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+        
+        // Switch Page
+        function switchPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update navigation
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            event.target.classList.add('active');
+            
+            // Close mobile menu
+            document.getElementById('navMenu').classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+        
+        // Show Modal
+        function showModal() {
+            document.getElementById('bookingModal').classList.add('active');
+        }
+        
+        // Close Modal
+        function closeModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+        }
+        
+        // Show Tour Details Functions
+        function showPetraTourDetails() {
+            document.getElementById('petraTourDetailsModal').classList.add('active');
+        }
+        
+        function closePetraTourDetails() {
+            document.getElementById('petraTourDetailsModal').classList.remove('active');
+        }
+        
+        function showShobakTourDetails() {
+            document.getElementById('shobakTourDetailsModal').classList.add('active');
+        }
+        
+        function closeShobakTourDetails() {
+            document.getElementById('shobakTourDetailsModal').classList.remove('active');
+        }
+        
+        function showWadiRumTourDetails() {
+            document.getElementById('wadiRumTourDetailsModal').classList.add('active');
+        }
+        
+        function closeWadiRumTourDetails() {
+            document.getElementById('wadiRumTourDetailsModal').classList.remove('active');
+        }
+        
+        function showAqabaTourDetails() {
+            document.getElementById('aqabaTourDetailsModal').classList.add('active');
+        }
+        
+        function closeAqabaTourDetails() {
+            document.getElementById('aqabaTourDetailsModal').classList.remove('active');
+        }
+        
+        function showTafilaTourDetails() {
+            document.getElementById('tafilaTourDetailsModal').classList.add('active');
+        }
+        
+        function closeTafilaTourDetails() {
+            document.getElementById('tafilaTourDetailsModal').classList.remove('active');
+        }
+        
+        function showKarakTourDetails() {
+            document.getElementById('karakTourDetailsModal').classList.add('active');
+        }
+        
+        function closeKarakTourDetails() {
+            document.getElementById('karakTourDetailsModal').classList.remove('active');
+        }
+        
+        function showAmmanTourDetails() {
+            document.getElementById('ammanTourDetailsModal').classList.add('active');
+        }
+        
+        function closeAmmanTourDetails() {
+            document.getElementById('ammanTourDetailsModal').classList.remove('active');
+        }
+        
+        function showUmmQaisTourDetails() {
+            document.getElementById('ummQaisTourDetailsModal').classList.add('active');
+        }
+        
+        function closeUmmQaisTourDetails() {
+            document.getElementById('ummQaisTourDetailsModal').classList.remove('active');
+        }
+        
+        function showUmmJimalTourDetails() {
+            document.getElementById('ummJimalTourDetailsModal').classList.add('active');
+        }
+        
+        function closeUmmJimalTourDetails() {
+            document.getElementById('ummJimalTourDetailsModal').classList.remove('active');
+        }
+        
+        function showAshShifinaTourDetails() {
+            document.getElementById('ashShifinaTourDetailsModal').classList.add('active');
+        }
+        
+        function closeAshShifinaTourDetails() {
+            document.getElementById('ashShifinaTourDetailsModal').classList.remove('active');
+        }
+        
+        // Handle Form Submit
+        function handleSubmit(event) {
+            event.preventDefault();
+            showNotification(currentLang === 'ar' ? 'تم إرسال رسالتك بنجاح! سنرد عليك قريباً.' : 'Your message has been sent successfully! We will get back to you soon.');
+            event.target.reset();
+        }
+        
+        // Show Notification
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'notification';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+        
+        // Close modal when clicking outside
+        document.getElementById('bookingModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+        
+        // Close all tour details modals when clicking outside
+        document.querySelectorAll('.tour-details-modal').forEach(modal => {
+            modal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.classList.remove('active');
+                }
+            });
+        });
+        
+        // Close modals with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+                document.querySelectorAll('.tour-details-modal').forEach(modal => {
+                    modal.classList.remove('active');
+                });
+            }
+        });
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            updateDateTime();
+            setInterval(updateDateTime, 1000);
+            updateLanguage();
+            updateWeather();
+            // Update weather every 30 minutes
+            setInterval(updateWeather, 30 * 60 * 1000);
+        });
+    </script>
+</body>
+</html>
